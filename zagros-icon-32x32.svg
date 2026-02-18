@@ -1,0 +1,47 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="30%">
+      <stop offset="0%" style="stop-color:#FFD54F"/>
+      <stop offset="50%" style="stop-color:#FF8A65"/>
+      <stop offset="100%" style="stop-color:#5E35B1"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="16" fill="url(#sky)"/>
+  
+  <!-- Mountains -->
+  <path d="M0,24 L6,16 L10,19 L16,12 L22,19 L26,16 L32,24 Z" fill="#3949AB" opacity="0.7"/>
+  <path d="M4,24 L10,18 L14,20 L20,15 L28,24 Z" fill="#5C6BC0" opacity="0.8"/>
+  
+  <!-- Goat body -->
+  <ellipse cx="16" cy="19" rx="4.5" ry="5" fill="#FF8A65"/>
+  <ellipse cx="16" cy="18" rx="3.5" ry="4" fill="#FFAB91"/>
+  
+  <!-- Goat face -->
+  <ellipse cx="16" cy="16" rx="3" ry="3.5" fill="#FFCCBC"/>
+  <path d="M14.5,16 Q14,17 14.5,17.5 M17.5,16 Q18,17 17.5,17.5" fill="#FFAB91"/>
+  
+  <!-- Horns -->
+  <path d="M13.5,13 Q12,11 12.5,9 L13,10.5 L13.5,13 Z" fill="#8D6E63"/>
+  <path d="M18.5,13 Q20,11 19.5,9 L19,10.5 L18.5,13 Z" fill="#8D6E63"/>
+  
+  <!-- Eyes -->
+  <circle cx="14.5" cy="15.5" r="0.8" fill="#3E2723"/>
+  <circle cx="17.5" cy="15.5" r="0.8" fill="#3E2723"/>
+  <circle cx="14.7" cy="15.3" r="0.3" fill="white"/>
+  <circle cx="17.7" cy="15.3" r="0.3" fill="white"/>
+  
+  <!-- Nose -->
+  <ellipse cx="16" cy="17" rx="0.5" ry="0.4" fill="#6D4C41"/>
+  
+  <!-- Beard -->
+  <path d="M15,18 L15,19.5 M16,18.5 L16,20 M17,18 L17,19.5" stroke="#FFAB91" stroke-width="0.6" stroke-linecap="round"/>
+  
+  <!-- Ears -->
+  <ellipse cx="13" cy="14.5" rx="0.8" ry="1.5" fill="#FFAB91"/>
+  <ellipse cx="19" cy="14.5" rx="0.8" ry="1.5" fill="#FFAB91"/>
+  
+  <!-- Border -->
+  <circle cx="16" cy="16" r="15.5" fill="none" stroke="#1A237E" stroke-width="1"/>
+</svg>
